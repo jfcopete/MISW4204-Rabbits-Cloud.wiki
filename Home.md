@@ -9,3 +9,6 @@
 | César Forero  | jc.foreroo1@uniandes.edu.co  | JulioCesarForero |Product Owner|
 | Cristhian Delgado  | cdelgado@uniandes.edu.co  | cristhiandp  | Scrum Master |
 | Fernando Copete  | jf.copete@uniandes.edu.co  | jfcopete  | Developer |
+
+Plan de pruebas:
+[Plan de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/cc_delgado_uniandes_edu_co/Ec87uqfT5GdLo9e7WgXpP9gBMrfDGVf4PGpf4gSHl6kGuA?e=39Y0Dm)
