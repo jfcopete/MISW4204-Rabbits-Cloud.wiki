@@ -15,3 +15,6 @@ Plan de pruebas:
 
 Postman:
 [Drones.postman_collection.json](https://github.com/jfcopete/MISW4204-Rabbits-Cloud/files/14974289/Drones.postman_collection.json)
+
+Video:
+[Video demostración](https://youtu.be/BfCPBVu7abs)
