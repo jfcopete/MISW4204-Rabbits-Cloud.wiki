@@ -16,7 +16,7 @@ Plan de pruebas:
 Postman:
 [Drones.postman_collection.json](https://github.com/jfcopete/MISW4204-Rabbits-Cloud/files/15057807/Drones.postman_collection.json)
 
-Video:
+Video Semana 2:
 [Video demostración](https://youtu.be/BfCPBVu7abs)
 
 Reporte pruebas de estres:
