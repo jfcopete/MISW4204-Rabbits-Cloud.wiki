@@ -1,7 +1,7 @@
 Se adjutna el Docuemnto de Arquitectura correspondiente 
-[Arquitectura Cloud S2.pdf](https://github.com/jfcopete/MISW4204-Rabbits-Cloud/files/14975270/Arquitectura.Cloud.S2.pdf)
-
-Se adjunta documentos de arquitectura actualizados para entrega de semana 3:
+[Arquitectura Cloud S2.pdf](https://github.com/jfcopete/MISW4204-Rabbits-Cloud/files/14975270/Arquitectura.Cloud.S2.pdf)  
+____________________________________________________________________________________________________
+###Se adjunta documentos de arquitectura actualizados para entrega de semana 3:
 
 ## Diagrama funcional
 [Diagrama funcional.pdf](https://github.com/jfcopete/MISW4204-Rabbits-Cloud/files/15058053/Architecture.diagrams.pdf)
