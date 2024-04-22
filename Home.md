@@ -14,7 +14,7 @@ Plan de pruebas:
 [E1-Plan de análisis de capacidad.pdf](https://uniandes-my.sharepoint.com/:b:/g/personal/cc_delgado_uniandes_edu_co/Ec87uqfT5GdLo9e7WgXpP9gBMrfDGVf4PGpf4gSHl6kGuA?e=39Y0Dm)
 
 Postman:
-[Drones.postman_collection.json](https://github.com/jfcopete/MISW4204-Rabbits-Cloud/files/14974289/Drones.postman_collection.json)
+[Drones.postman_collection.json](https://github.com/jfcopete/MISW4204-Rabbits-Cloud/files/15057807/Drones.postman_collection.json)
 
 Video:
 [Video demostración](https://youtu.be/BfCPBVu7abs)
