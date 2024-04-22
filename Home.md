@@ -19,5 +19,5 @@ Postman:
 Video:
 [Video demostración](https://youtu.be/BfCPBVu7abs)
 
-Pruebas de estres:
+Reporte pruebas de estres:
 
