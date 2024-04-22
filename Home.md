@@ -20,7 +20,8 @@ Video:
 [Video demostración](https://youtu.be/BfCPBVu7abs)
 
 Reporte pruebas de estres:
+
 [archivo para 10 usuarios](https://uniandes-my.sharepoint.com/:u:/g/personal/cc_delgado_uniandes_edu_co/EROSY7nqrUBJiprt6ECT5EoBeYRnw2_fwIKNsrVCKtsUUA?e=GFT8Lz)
--
+
 [archivo para 1000 usuarios](https://uniandes-my.sharepoint.com/:u:/g/personal/cc_delgado_uniandes_edu_co/EXVGtOCTVf9PpYl9ammga9AB58gsQ-zYBfhxC4yXVwXlpg?e=XClJVa)
 
