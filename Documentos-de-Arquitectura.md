@@ -20,7 +20,7 @@ ________________________________________________________________________________
 ![fastapi](https://github.com/jfcopete/MISW4204-Rabbits-Cloud/assets/142282285/43441ee6-2bd8-490e-8611-c0942f833f67)
 Todos los endpoints fueron verificados para garantizar el cumplimiento de los requisitos funcionales. El endpoint de descarga de video ahora direcciona al link de descarga del video desde el bucket de Cloud Storage correspondiente. 
 
-## Diagrama de arquitectura Entrega Semana 3. Escalabilidad en la capa WEB.  
+## E3. Diagrama de arquitectura Entrega Semana 3. Escalabilidad en la capa WEB.  
 ![Architecture diagrams - Marco 8 (2)](https://github.com/jfcopete/MISW4204-Rabbits-Cloud/assets/142282285/3aedfba1-8c5e-40c5-ae09-4e6b79838877)
 
 Se ha implementado una arquitectura diseñada para potenciar la escalabilidad de la capa WEB de nuestra aplicación. Esta arquitectura incorpora un balanceador de cargas que dirige las solicitudes hacia las instancias pertinentes del grupo de instancias que aloja nuestra Rest API. Esta Rest API está configurada para escalar automáticamente, incrementando su capacidad de 1 a 3 instancias según la demanda.
