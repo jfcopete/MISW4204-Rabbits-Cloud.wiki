@@ -22,9 +22,6 @@ Video Semana 2:
 Video Semana 3:
 [Video Demostracion](https://uniandes-my.sharepoint.com/:v:/g/personal/cc_delgado_uniandes_edu_co/ETNolfyk521FkADT6y_8LQkB9RuZIuowa0-6NsU4KuIwWg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=8JVI61)
 ------------------------------------------------------------------------------
-Video Semana 4:
-[Video Demostracion]()
-------------------------------------------------------------------------------
 Video Semana 5:
 [Video Demostracion](https://uniandes-my.sharepoint.com/:v:/r/personal/cc_delgado_uniandes_edu_co/Documents/Cloud/Week5/Reuni%C3%B3n%20AutoScalling.mkv?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=EfklqJ)
 ------------------------------------------------------------------------------
