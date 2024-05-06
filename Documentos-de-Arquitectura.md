@@ -18,7 +18,7 @@ ________________________________________________________________________________
 
 ## Endpoints de Fast API
 ![fastapi](https://github.com/jfcopete/MISW4204-Rabbits-Cloud/assets/142282285/43441ee6-2bd8-490e-8611-c0942f833f67)
-Todos los endpoints fueron verificados para garantizar el cumplimiento de los requisitos funcionales. El endpoint de descarga de video ahora entrega direcciona al link de descarga del video desde el bucket de Cloud Storage correspondiente. 
+Todos los endpoints fueron verificados para garantizar el cumplimiento de los requisitos funcionales. El endpoint de descarga de video ahora direcciona al link de descarga del video desde el bucket de Cloud Storage correspondiente. 
 
 ## Diagrama de arquitectura Entrega Semana 3. Escalabilidad en la capa WEB.  
 ![Architecture diagrams - Marco 8](https://github.com/jfcopete/MISW4204-Rabbits-Cloud/assets/142282285/aa631a2c-bb59-450e-bf06-280ffba24c67)  
