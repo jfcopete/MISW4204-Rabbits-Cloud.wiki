@@ -30,3 +30,5 @@ Video Semana 3:
 
 ### Analisis de capacidad y consideraciones: [E4-Análisis de capacidad.pdf](https://uniandes-my.sharepoint.com/:b:/g/personal/cc_delgado_uniandes_edu_co/ETyYGOS9eBBBvrSNeWugVmkBPCIgdn8fxdm-ufpqcfgWdQ?e=AWihTf)
 
+### Arquitectura de la aplicación: [E4- Arquitectura de la aplicación](https://github.com/jfcopete/MISW4204-Rabbits-Cloud/files/15290053/E4-.Arquitectura.de.la.aplicacion.1.pdf)
+
