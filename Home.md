@@ -25,12 +25,8 @@ Video Semana 3:
 ## Video Semana 5:
 [Video Demostracion](https://uniandes-my.sharepoint.com/:v:/r/personal/cc_delgado_uniandes_edu_co/Documents/Cloud/Week5/Reuni%C3%B3n%20AutoScalling.mkv?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=EfklqJ)
 ------------------------------------------------------------------------------
+## Video de entrega 4 Semana 6
+[Video de entrega 4 Semana 6](https://uniandes-my.sharepoint.com/:v:/g/personal/cc_delgado_uniandes_edu_co/Eb17DggzEbdNrhusTrbJffUBovxZaQwT1p5_4gRCl-IChg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=aneT7G)
 
 ### Analisis de capacidad y consideraciones: [E3-Análisis de capacidad.pdf](https://github.com/jfcopete/MISW4204-Rabbits-Cloud/files/15217872/E3-Analisis.de.capacidad.pdf)
-
-Reporte pruebas de estres:
-
-[archivo para 10 usuarios](https://uniandes-my.sharepoint.com/:u:/g/personal/cc_delgado_uniandes_edu_co/EROSY7nqrUBJiprt6ECT5EoBeYRnw2_fwIKNsrVCKtsUUA?e=GFT8Lz)
-
-[archivo para 1000 usuarios](https://uniandes-my.sharepoint.com/:u:/g/personal/cc_delgado_uniandes_edu_co/EXVGtOCTVf9PpYl9ammga9AB58gsQ-zYBfhxC4yXVwXlpg?e=XClJVa)
 
