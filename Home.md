@@ -34,8 +34,14 @@ Postman:
 ### Video E5 : [Video E5 Semana 8](https://uniandes-my.sharepoint.com/:v:/g/personal/cc_delgado_uniandes_edu_co/EbT6bnHV13dJvRwsEi9Ug6cBD-hIZSVRPky50xLcz3HlPQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=sMlKcC)
 ### Requerimientos funcionales: [Video Requerimientos funcionales E5 PaaS](https://uniandes-my.sharepoint.com/:v:/g/personal/cc_delgado_uniandes_edu_co/ER3sLtFnEIFAvTLIHUnyPWgBUDo-BRX4mLK9C_O_hO8oMA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=4gRnYx)
 ### Analisis de capacidad y consideraciones: [E5-Análisis de capacidad.pdf]()
-### Arquitectura de la aplicación: [E5- Arquitectura de la aplicación.pdf]()
-### Imagenes Arquitectura de la aplicación: [![Architecture diagrams - Vista Despliege E5 S8 (3)](https://github.com/jfcopete/MISW4204-Rabbits-Cloud/assets/142272219/656cd518-a824-4446-ac94-b98a4168f3d9)]()
-### Imagenes Arquitectura de la aplicación PaaS: [![Architecture diagrams - Vista Despliege E5 S7 y S8 PAAS](https://github.com/jfcopete/MISW4204-Rabbits-Cloud/assets/142272219/7bac113f-4bc6-46ae-87eb-71a5e22d6202)]()
+### Arquitectura de la aplicación: [E5- Arquitectura de la aplicación.pdf](https://github.com/jfcopete/MISW4204-Rabbits-Cloud/files/15448689/E5.documento.arquitectura.pdf)
+#### Anexo A : [E5 Anexo A.pdf](https://github.com/jfcopete/MISW4204-Rabbits-Cloud/files/15448691/E5.Anexo.A.pdf)
+
+#### Anexo B : [E5 Anexo B.pdf](https://github.com/jfcopete/MISW4204-Rabbits-Cloud/files/15448693/E5.Anexo.B.pdf)
+
+#### Anexo C : [E5 Anexo C.pdf](https://github.com/jfcopete/MISW4204-Rabbits-Cloud/files/15448694/E5.Anexo.C.pdf)
+
+### Diagrama Arquitectura de la aplicación PaaS Vista Funcional: [![VistaFuncional E5 S8](https://github.com/jfcopete/MISW4204-Rabbits-Cloud/assets/142272219/656cd518-a824-4446-ac94-b98a4168f3d9)]()
+### Diagrama Arquitectura de la aplicación PaaS Vista Despliegue: [![Vista Despliege E5 S8](https://github.com/jfcopete/MISW4204-Rabbits-Cloud/assets/142272219/7bac113f-4bc6-46ae-87eb-71a5e22d6202)]()
 
 
