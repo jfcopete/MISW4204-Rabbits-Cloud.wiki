@@ -36,4 +36,6 @@ Postman:
 ### Analisis de capacidad y consideraciones: [E5-Análisis de capacidad.pdf]()
 ### Arquitectura de la aplicación: [E5- Arquitectura de la aplicación.pdf]()
 ### Imagenes Arquitectura de la aplicación: [![Architecture diagrams - Vista Despliege E5 S8 (3)](https://github.com/jfcopete/MISW4204-Rabbits-Cloud/assets/142272219/656cd518-a824-4446-ac94-b98a4168f3d9)]()
-### Imagenes Arquitectura de la aplicación PaaS: (![Architecture diagrams - Vista Despliege E5 S7 y S8 PAAS](https://github.com/jfcopete/MISW4204-Rabbits-Cloud/assets/142272219/7bac113f-4bc6-46ae-87eb-71a5e22d6202))
+### Imagenes Arquitectura de la aplicación PaaS: [![Architecture diagrams - Vista Despliege E5 S7 y S8 PAAS](https://github.com/jfcopete/MISW4204-Rabbits-Cloud/assets/142272219/7bac113f-4bc6-46ae-87eb-71a5e22d6202)]()
+
+
